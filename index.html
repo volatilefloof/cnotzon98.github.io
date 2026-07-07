@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Microsoft 365, SharePoint, and enterprise automation projects.">
+  <title>cnotzon98 | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="logo">cnotzon98</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Microsoft 365 &amp; Enterprise Automation</p>
+      <h1>Building tools that scale<br>governance and simplify work</h1>
+      <p class="hero-subtitle">
+        I architect and ship desktop applications, SharePoint integrations, and
+        automation that help teams migrate, govern, and operate at scale.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="https://github.com/cnotzon98" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="code-block">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-title">SharePointHelper.cs</span>
+        </div>
+        <pre><code><span class="kw">var</span> odopenUrl = <span class="fn">BuildOdopenUrl</span>(
+  siteId, webId, listId,
+  userEmail, webUrl,
+  listTitle, webTitle
+);
+<span class="kw">await</span> <span class="fn">SyncDocumentLibrary</span>(odopenUrl);</code></pre>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <p>
+            I lead digital transformation initiatives focused on Microsoft 365 —
+            from full-scale SharePoint Online migrations to building centralized
+            governance tooling that replaces dozens of one-off scripts.
+          </p>
+          <p>
+            My work spans C# desktop apps, SharePoint CSOM, Microsoft Graph,
+            PowerShell automation, and polished operator-facing UIs. I care about
+            least-privilege access, auditability, and experiences that save admins
+            and end users real time.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-lead">Selected work from enterprise Microsoft 365 initiatives.</p>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>C#</li>
+              <li>PowerShell</li>
+              <li>XAML</li>
+              <li>HTML / CSS</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Platforms</h3>
+            <ul class="tag-list">
+              <li>SharePoint Online</li>
+              <li>Microsoft Graph</li>
+              <li>Microsoft Entra ID</li>
+              <li>Intune</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Focus Areas</h3>
+            <ul class="tag-list">
+              <li>CSOM</li>
+              <li>PIM Elevation</li>
+              <li>Storage Analytics</li>
+              <li>Permission Auditing</li>
+              <li>Desktop UI (WPF / WinForms)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-lead">Open to discussing enterprise tooling, SharePoint architecture, and automation work.</p>
+        <div class="contact-links">
+          <a href="mailto:cnotzon98@tamu.edu" class="contact-card">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">cnotzon98@tamu.edu</span>
+          </a>
+          <a href="https://github.com/cnotzon98" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/cnotzon98</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> cnotzon98. Built with GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
